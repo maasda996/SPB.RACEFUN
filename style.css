@@ -41,6 +41,7 @@ header {
     font-size: clamp(1.1rem, 2.5vw, 1.5rem);
     font-weight: bold;
     letter-spacing: 1px;
+    text-decoration: none;
 }
 
 nav ul {
@@ -60,7 +61,8 @@ nav a {
 }
 
 nav a:hover,
-nav a:focus {
+nav a:focus,
+nav a.active {
     color: #ffffff;
     border-bottom: 2px solid #ff0077;
 }
@@ -88,7 +90,7 @@ main {
     gap: 1.5rem;
 }
 
-.section-hero, .section-track, .section-drift {
+.section-hero, .section-track, .section-drift, #rental {
     background-color: #1a1c20;
     background-size: cover;
     background-position: center;
@@ -100,7 +102,8 @@ main {
 
 .section-hero::before, 
 .section-track::before, 
-.section-drift::before {
+.section-drift::before,
+#rental::before {
     content: '';
     position: absolute;
     inset: 0;
@@ -110,7 +113,8 @@ main {
 
 .section-hero .section-content,
 .section-track .section-content,
-.section-drift .section-content {
+.section-drift .section-content,
+#rental .section-content {
     position: relative;
     z-index: 2;
 }
